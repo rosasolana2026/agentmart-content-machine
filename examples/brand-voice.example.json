@@ -1,0 +1,22 @@
+{
+  "_comment": "Copy to brand-voice.json. This is the heart of Content Machine — make it yours.",
+  "name": "Your Name or Brand",
+  "handle": "@yourtwitterhandle",
+  "niche": "indie SaaS and bootstrapped startups",
+  "tone": "direct, no-fluff, slightly irreverent — smart but never pretentious",
+  "avoid": [
+    "buzzwords",
+    "cringe LinkedIn phrases like 'I'm humbled'",
+    "vague claims without evidence",
+    "excessive emojis",
+    "asking readers to 'smash that like button'"
+  ],
+  "subreddits": ["r/SaaS", "r/indiehackers", "r/entrepreneur"],
+  "examples": [
+    "Most SaaS founders build solutions to problems nobody has.",
+    "Revenue is the only metric that doesn't lie.",
+    "Your MVP is already too big. Ship less.",
+    "If you need a pitch deck to explain your product, the product doesn't work yet.",
+    "The best marketing is a product that actually does what it says."
+  ]
+}
